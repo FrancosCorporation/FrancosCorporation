@@ -12,3 +12,4 @@ Extraído dos documentos soltos do projeto; a origem está entre parênteses. Os
 - `ls -la` mostra apenas `.git`, `LICENSE`, `README.md`, `REDMI.md` sem `.gitignore` em 2026-10-05 (docs/MELHORIAS.md)
 - README.md linhas 20-22, 62-64, 117-121, 138-140, 146-150 contêm links externos sem data de revisão (docs/MELHORIAS.md)
 - Análise gerada em 2026-10-05, estado da execução atualizado em 2026-10-11 (docs/MELHORIAS.md)
+- CI passou no commit `be705be` em 22/12/2026: <https://github.com/FrancosCorporation/FrancosCorporation/actions/runs/50987613650>

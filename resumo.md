@@ -13,4 +13,4 @@ Extraído dos documentos soltos do projeto; a origem está entre parênteses. Os
 - `SECURITY.md` criado declarando escopo de documentação e canal de contato (docs/MELHORIAS.md)
 - Workflow `.github/workflows/lint.yml` configurado com markdownlint e link-check em push/PR para main (docs/MELHORIAS.md)
 - README inclui data de revisão de links externos no rodapé (docs/MELHORIAS.md)
-- Execução em waves: Wave 1 (`.gitignore` + versionamento) concluída, Wave 2 (DOC-01, IMP-01) concluída, Wave 3 (SEC-01, DEVOPS-01) implementada mas CI não executada (docs/MELHORIAS.md)
+- Execução em waves: Wave 1 (`.gitignore` + versionamento) concluída, Wave 2 (DOC-01, IMP-01) concluída, Wave 3 (SEC-01, DEVOPS-01) concluída, com a CI passando na `main` em 22/12/2026 (docs/MELHORIAS.md)
