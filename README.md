@@ -1,10 +1,10 @@
-<div align="center">
-
 # Rodolfo Franco
+
+<div align="center">
 
 ![Rodolfo Franco, desenvolvedor full stack](assets/capa.svg)
 
-**Python · Rust · TypeScript · C# · Java**
+Python · Rust · TypeScript · C# · Java
 
 Construo software de ponta a ponta: de ferramentas de sistema para Linux a APIs,
 bots, pipelines de IA e aplicações web.
@@ -61,7 +61,7 @@ versionado, documentado e rodando em produção própria.
 ## Stack
 
 | Área | Tecnologias |
-|---|---|
+| --- | --- |
 | Linguagens | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | Back-end | Node.js · NestJS · Express · Django · .NET · Spring · Elixir/Phoenix |
 | Front-end | React · React Native · Next.js · HTML/CSS |
@@ -74,7 +74,7 @@ versionado, documentado e rodando em produção própria.
 ### Ferramentas Linux (ativos, 2026)
 
 | Projeto | Descrição | Stack |
-|---|---|---|
+| --- | --- | --- |
 | [brightness-control](https://github.com/FrancosCorporation/brightness-control) | Controle de brilho para monitores externos via DDC/CI (hardware) e xrandr (software), com interface GTK3, live preview e debounce inteligente. | Python · GTK3 |
 | [ds4linux](https://github.com/FrancosCorporation/ds4linux) | Emulador de DualShock 4 para Linux: use o controle de PS4 como controle virtual Xbox/PS4, com editor de perfis estilo DS4Windows. | Python · uinput |
 | [FrancosVox](https://github.com/FrancosCorporation/FrancosVox) | Ditado por voz em português do Brasil para Linux, com GPU Vulkan, OSD visual e suporte ABNT2/Wayland. | Shell · Vulkan |
@@ -82,7 +82,7 @@ versionado, documentado e rodando em produção própria.
 ### IA e dados
 
 | Projeto | Descrição | Stack |
-|---|---|---|
+| --- | --- | --- |
 | HeartMula (privado) | Pipeline de IA generativa otimizado para GPUs de 8 GB de VRAM. | Python |
 | meu-qwen3-tts (privado) | Síntese de voz local com Qwen3 TTS. | Python |
 | binance_trade_bot_tester (privado) | Framework de testes/backtests para bots de trade na Binance — histórico de 300+ commits. | Python |
@@ -92,7 +92,7 @@ versionado, documentado e rodando em produção própria.
 ### Web, APIs e produtos
 
 | Projeto | Descrição | Stack |
-|---|---|---|
+| --- | --- | --- |
 | [doben_eccomerce_store](https://github.com/FrancosCorporation/doben_eccomerce_store) | Loja e-commerce completa. | TypeScript |
 | [recruiters-apllication-example](https://github.com/FrancosCorporation/recruiters-apllication-example) | Aplicação de exemplo voltada a processos de recrutamento. | JavaScript |
 | [condominio_api](https://github.com/FrancosCorporation/condominio_api) | API REST de administração condominial. | C# · .NET |
@@ -119,7 +119,7 @@ Trabalho atual em plataforma própria da empresa, mantido em repositórios priva
 ### Estudos e formação
 
 | Projeto | Descrição |
-|---|---|
+| --- | --- |
 | [projeto_integrador_analisador_csv](https://github.com/FrancosCorporation/projeto_integrador_analisador_csv) | Analisador de CSV — projeto integrador acadêmico. Java |
 | [chat_criptografado](https://github.com/FrancosCorporation/chat_criptografado) | Chat P2P com criptografia — estudo de segurança. Java |
 | [jogo_da_velha_ia](https://github.com/FrancosCorporation/jogo_da_velha_ia) | Jogo da velha com IA — estudo de algoritmos. Java |
