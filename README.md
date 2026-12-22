@@ -21,12 +21,12 @@ bots, pipelines de IA e aplicações web.
 
 ## Jogue no navegador
 
-### Repo Racer — explore meus repositórios em 3D
+### Repo Racer: corrida 3D contra os meus repositórios
 
-Uma noite de chuva numa cidade neon. Dirija e visite cada projeto: pare na praça iluminada e
-pressione **E** para abrir o repositório no GitHub.
+Três voltas numa ilha, largando no pôr do sol e chegando de noite. Os sete rivais são projetos
+meus, e o resultado da corrida leva ao repositório de cada um.
 
-[![Repo Racer](https://raw.githubusercontent.com/FrancosCorporation/repo-racer/main/preview.png)](https://francoscorporation.github.io/repo-racer/)
+[![Repo Racer](https://raw.githubusercontent.com/FrancosCorporation/repo-racer/main/preview.jpg)](https://francoscorporation.github.io/repo-racer/)
 
 [**Jogar agora**](https://francoscorporation.github.io/repo-racer/) · [código-fonte](https://github.com/FrancosCorporation/repo-racer)
 
