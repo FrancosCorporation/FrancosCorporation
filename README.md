@@ -171,5 +171,5 @@ pipelines (Ollama, ComfyUI, speech-to-text, TTS) and REST APIs
 | `assets/capa.svg` | Capa animada |
 | `Icons/` | Ícones antigos, mantidos por causa de links externos |
 | `docs/JOGOS.md` | Catálogo dos jogos com IA local |
-| `docs/MELHORIAS.md` | Histórico de melhorias |
+| `plan.md` | Histórico de melhorias |
 | `.github/workflows/lint.yml` | Conferência de Markdown e links |
