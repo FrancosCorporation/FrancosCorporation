@@ -2,7 +2,7 @@
 
 # Rodolfo Franco
 
-### Desenvolvedor Full Stack
+![Rodolfo Franco, desenvolvedor full stack](assets/capa.svg)
 
 **Python · Rust · TypeScript · C# · Java**
 
@@ -16,6 +16,28 @@ bots, pipelines de IA e aplicações web.
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B55\_62\_98585--5588-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=5562985835588)
 
 </div>
+
+---
+
+## Jogue no navegador
+
+### Repo Racer — explore meus repositórios em 3D
+
+Uma noite de chuva numa cidade neon. Dirija e visite cada projeto: pare na praça iluminada e
+pressione **E** para abrir o repositório no GitHub.
+
+[![Repo Racer](https://raw.githubusercontent.com/FrancosCorporation/repo-racer/main/preview.png)](https://francoscorporation.github.io/repo-racer/)
+
+[**Jogar agora**](https://francoscorporation.github.io/repo-racer/) · [código-fonte](https://github.com/FrancosCorporation/repo-racer)
+
+### Jogos com IA local
+
+Um modelo de linguagem roda dentro do navegador (WebGPU), sem servidor.
+
+| [Jogo da Velha](https://francoscorporation.github.io/jogo_da_velha_ia/) | [Xadrez](https://francoscorporation.github.io/xadrez_ia/) | [Damas](https://francoscorporation.github.io/damas_ia/) | [Lig 4](https://francoscorporation.github.io/lig4_ia/) | [Futebol de Botão](https://francoscorporation.github.io/botao_ia/) |
+| :---: | :---: | :---: | :---: | :---: |
+
+Código e detalhes no [catálogo de jogos](docs/JOGOS.md).
 
 ---
 
@@ -104,17 +126,6 @@ Trabalho atual em plataforma própria da empresa, mantido em repositórios priva
 | NLW 5/6 (Rocketseat) | Bootcamps full stack: React, React Native, Next.js, Node. TypeScript/JS |
 | [wabanex](https://github.com/FrancosCorporation/wabanex) | Estudo de Elixir/Phoenix com testes. |
 
-## Jogue no navegador
-
-### Repo Racer — explore meus repositórios em 3D
-
-Dirija por uma cidade neon e visite cada projeto: pare na praça iluminada e
-pressione **E** para abrir o repositório no GitHub.
-
-[![Repo Racer](https://raw.githubusercontent.com/FrancosCorporation/repo-racer/main/preview.png)](https://francoscorporation.github.io/repo-racer/)
-
-[**Jogar agora**](https://francoscorporation.github.io/repo-racer/) · [código-fonte](https://github.com/FrancosCorporation/repo-racer)
-
 ## Estatísticas
 
 <div align="center">
@@ -151,3 +162,14 @@ pipelines (Ollama, ComfyUI, speech-to-text, TTS) and REST APIs
 ---
 
 > Última revisão do inventário de links externos: 2026-10-11. Repositórios foram conferidos; a disponibilidade das páginas e destinos externos é acompanhada pelo workflow de links.
+
+## Como este repositório está organizado
+
+| Caminho | O que é |
+| --- | --- |
+| `README.md` | Esta página de perfil |
+| `assets/capa.svg` | Capa animada |
+| `Icons/` | Ícones antigos, mantidos por causa de links externos |
+| `docs/JOGOS.md` | Catálogo dos jogos com IA local |
+| `docs/MELHORIAS.md` | Histórico de melhorias |
+| `.github/workflows/lint.yml` | Conferência de Markdown e links |

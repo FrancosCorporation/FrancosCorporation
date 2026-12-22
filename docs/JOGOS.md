@@ -1,4 +1,4 @@
-# REDMI — Jogos com IA Local
+# Jogos com IA Local
 
 Repositórios com LLM 100% local (WebGPU):
 

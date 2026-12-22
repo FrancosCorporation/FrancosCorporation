@@ -1,5 +1,7 @@
 # MELHORIAS — FrancosCorporation
 
+> Registro histórico: os caminhos citados são os da época. `REDMI.md` hoje é `docs/JOGOS.md`.
+
 > **Gerado por análise de código em 2026-10-05** · branch `main` · repositório de perfil/organização **sem código-fonte** (apenas documentação)
 > Fatos verificados por leitura direta do repositório (`git ls-files`, `wc -l`, inspeção dos arquivos). Nenhum arquivo:linha foi inventado.
 

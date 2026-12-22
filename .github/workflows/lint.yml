@@ -20,7 +20,7 @@ jobs:
         with:
           globs: |
             README.md
-            REDMI.md
+            docs/JOGOS.md
             SECURITY.md
 
       - name: Conferir links externos e internos
@@ -32,4 +32,4 @@ jobs:
             --exclude '^https://github-profile-summary-cards\.vercel\.app/'
             --exclude '^https://streak-stats\.demolab\.com/'
             --exclude '^https://www\.linkedin\.com/'
-            README.md REDMI.md SECURITY.md
+            README.md docs/JOGOS.md SECURITY.md
