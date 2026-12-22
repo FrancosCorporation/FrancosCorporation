@@ -21,10 +21,10 @@ bots, pipelines de IA e aplicações web.
 
 ## Jogue no navegador
 
-### Repo Racer: corrida 3D contra os meus repositórios
+### Repo Racer: uma cidade 3D com os meus repositórios
 
-Três voltas numa ilha, largando no pôr do sol e chegando de noite. Os sete rivais são projetos
-meus, e o resultado da corrida leva ao repositório de cada um.
+Cada repositório é uma loja: dirija pela cidade, estacione na vaga e entre. Três eventos na rua
+levam às corridas na costa, no centro e na serra.
 
 [![Repo Racer](https://raw.githubusercontent.com/FrancosCorporation/repo-racer/main/preview.jpg)](https://francoscorporation.github.io/repo-racer/)
 
